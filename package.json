@@ -12,8 +12,5 @@
   "dependencies": {
     "node-addon-api": "^8.0.0",
     "node-gyp": "^13.2.0"
-  },
-  "resolutions": {
-    "picomatch": ">=4.0.4"
   }
 }
